@@ -7,6 +7,7 @@ system.(name).value.(system.soak.value)
 
 ## Motes
 -system.motes.peripheral.value
+
 -system.motes.personal.value
 
 ## Health
