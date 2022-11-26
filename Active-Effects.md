@@ -6,16 +6,18 @@ Fields with multiple words have no spaces and all lowercase
 system.(name).value.(system.soak.value)
 
 ## Motes
--system.motes.peripheral.value
+system.motes.peripheral.value
 
--system.motes.personal.value
+system.motes.personal.value
 
 ## Health
 system.motes.one.value (Same for other values, zero,one,two,four)
 
 ## Attributes/Ability
 system.attributes.(name).value
+
 system.abilities.(name).value
+
 system.pools.(name).value
 
 ## Experience
