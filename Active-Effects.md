@@ -12,6 +12,7 @@ system.motes.personal.value
 
 ## Health
 PC: system.health.one.value (Same for other values, zero,one,two,four)
+
 NPC: system.health.value
 
 ## Attributes/Ability
