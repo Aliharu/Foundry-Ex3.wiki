@@ -3,7 +3,7 @@
 Fields with multiple words have no spaces and all lowercase
 
 ## Base Values (soak, parry, armoredsoak, willpower, )
-system.(name).value (system.soak.value)
+system.(name).value.(system.soak.value)
 
 ## Motes
 system.motes.peripheral.value
