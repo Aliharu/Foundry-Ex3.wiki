@@ -21,4 +21,4 @@ system.pools.(name).value
 system.experience.(standard or exalt).value
 
 ## Craft
-system.craft.(experience or slots).<name>.value
+system.craft.(experience or slots).(name).value
