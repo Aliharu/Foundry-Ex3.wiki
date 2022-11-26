@@ -7,5 +7,3 @@ Lancer Initiative - The onslaught automation requires this module to work correc
 Dice So Nice - Most base dice rolls support Dice so Nice integration.
 
 Polyglot - The languages on sheets supports polyglot
-
-TokenMagicFX - In settings there is an option to enable effects on anima.  Enabling this will automatically add tokeneffects based off the characters dot colors when their anima changes.
