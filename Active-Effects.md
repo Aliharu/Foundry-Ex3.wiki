@@ -11,9 +11,7 @@ system.motes.peripheral.value
 system.motes.personal.value
 
 ## Health
-PC: system.health.one.value (Same for other values, zero,one,two,four)
-
-NPC: system.health.value
+system.health.one.value (Same for other values, zero,one,two,four)
 
 ## Attributes/Ability
 system.attributes.(name).value
