@@ -11,11 +11,17 @@ For QCs things are a little more complicated.
 After pasting the text into the importer make the following changes
 
 -Add the name on the first line
+
 -Add a blank line and then END after the last item to tell the importer you are done.
+
 -Weapons, Actions, and Intimacies do not have lines between them.  All other items such as charms and spells do.
+
 -Make sure certain text is on the same line.  All of the intimacies content should be on one line.  Weapons can take up to 2 lines before they break.  Charms and spells should work without edits to their content.
+
 -If the import fails, check for inconsistencies.  Some stat blocks have inconsistent formatting such as using a comma instead of a semicolon to separate content.  This will make the formatter fail.
+
 -Grapple control will not be imported automatically due to difficulties in parsing the text
+
 -For intimacies both the formatting in the Dragonblood/Lunars books and the Core book and HDNP should work.
 
 # Item Search
