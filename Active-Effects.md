@@ -27,3 +27,6 @@ system.experience.(standard or exalt).value
 
 ## Craft
 system.craft.(experience or slots).(name).value
+
+# Preset Effects
+These Effects can be set on tokens and have specific effects on the dice roller that match their mechanical effects.  For example Full Defense will give +2 Defense while Surprised will give -2 Defense.
