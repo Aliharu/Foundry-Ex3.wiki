@@ -20,3 +20,9 @@ Onslaught will be added on targeted foes.  Each point on onslaught will decrease
 ![](https://github.com/Aliharu/Foundry-Ex3/blob/main/assets/wiki-images/initiative.PNG)
 
 When the "Next Round" button is clicked on characters it will restore 5 motes to each character in the combat.
+
+## Sequencer/J2BA
+
+In the "effects" tab of attacks you can set different effects to use with sequencer.  On attacks a certain macro will trigger the effect between the token rolling the attack and the targeted token.  Preset effects will work but you can input your own effects.  Non-Preset effects may not work or look good depending on what was inputted.
+
+This feature requires the Sequencer module.  Preset effects all use the J2BA free tier module.
