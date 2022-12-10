@@ -20,7 +20,12 @@ After pasting the text into the importer make the following changes
 
 -Grapple control will not be imported automatically due to difficulties in parsing the text
 
--For intimacies both the formatting in the Dragonblood/Lunars books and the Core book and HDNP should work.
+## Common Statblock pitfalls that the importer has a hard time with
+* The attack importer checks for parentheses to see where the damage value is located so additional parentheses can mess with the importer.
+* Some statblocks have typos.  Some charms are missing a colon after the end parentheses, make sure each charm has a parentheses at the end of it
+* Ravana Quin's statblock in Ex3 Core Rules uses a different format than both Adversaries and QCs and will need edits to work
+
+-For intimacies both the formatting in the Dragonblooded/Lunars books and the Core book and HDNP should work.
 
 # Item Search
 
