@@ -12,8 +12,6 @@ After pasting the text into the importer make the following changes
 
 -Add the name on the first line
 
--Add a blank line and then END after the last item to tell the importer you are done.
-
 -Weapons, Actions, and Intimacies do not have lines between them.  All other items such as charms and spells do.
 
 -Make sure certain text is on the same line.  All of the intimacies content should be on one line.  Weapons can take up to 2 lines before they break.  Charms and spells should work without edits to their content.
@@ -26,4 +24,8 @@ After pasting the text into the importer make the following changes
 
 # Item Search
 
+Item search button at the bottom of the compendium tab.  Will search compendium and world items.
+![](https://github.com/Aliharu/Foundry-Ex3/blob/main/assets/wiki-images/item_search.PNG)
+
 # Saved Rolls
+When you open the dice roller, you can save the configuration for your character.  Allows for easy access to charm combos.
