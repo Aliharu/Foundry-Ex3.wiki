@@ -26,9 +26,13 @@ When the "Next Round" button is clicked on characters it will restore 5 motes to
 In the "effects" tab of attacks you can set different effects to use with sequencer.  On attacks a certain macro will trigger the effect between the token rolling the attack and the targeted token.  Preset effects will work but you can input your own effects.  Non-Preset effects may not work or look good depending on what was inputted.
 
 For Attack animations to work
+
 -You must have the actor sheet open from the token by double clicking the token.
+
 -You must be targeting another token
+
 -Only attacks that hit the target will trigger the animation
+
 -Make sure the setting in settings is set to true to enable the animations
 
 This feature requires the Sequencer module.  Preset effects all use the J2BA free tier module.
