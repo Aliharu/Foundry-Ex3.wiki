@@ -19,6 +19,8 @@ Onslaught will be added on targeted foes.  Each point on onslaught will decrease
 
 ![](https://github.com/Aliharu/Foundry-Ex3/blob/main/assets/wiki-images/initiative.PNG)
 
+The Sun icon will set the current turn to that character, doing this will remove onslaught and defense penalties.
+
 When the "Next Round" button is clicked on characters it will restore 5 motes to each character in the combat.
 
 ## Sequencer/J2BA
