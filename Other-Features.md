@@ -4,7 +4,7 @@
 
 The template importer allows for the copy and paste of exalted charm and QC characters to make foundry items
 
-If importing a Spell or Charm simply copy pasting the text should work
+If importing a Spell or Charm simply copy pasting the text should work,  Just make sure the minimum requirements are on the same line (Matching the placeholder template) as page breaks will cause the importer to fail. 
 
 For QCs things are a little more complicated.
 
