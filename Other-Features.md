@@ -1,5 +1,3 @@
-# Craft Rolls
-
 # Template Importer
 
 The template importer allows for the copy and paste of exalted charm and QC characters to make foundry items
