@@ -18,8 +18,6 @@ After pasting the text into the importer make the following changes
 
 -If the import fails, check for inconsistencies.  Some stat blocks have inconsistent formatting such as using a comma instead of a semicolon to separate content.  This will make the formatter fail.
 
--Grapple control will not be imported automatically due to difficulties in parsing the text
-
 ## Common Statblock pitfalls that the importer has a hard time with
 * The attack importer checks for parentheses to see where the damage value is located so additional parentheses can mess with the importer.
 * Some statblocks have typos.  Some charms are missing a colon after the end parentheses, make sure each charm has a parentheses at the end of it.  The importer uses this colon to check if the "data" portion of the charm is done and the charm description begins.
