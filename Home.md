@@ -20,4 +20,6 @@ TokenMagicFX - Has support for automatic effects on anima changes
 
 [Combat Automations](https://github.com/Aliharu/Foundry-Ex3/wiki/Combat-Automations)
 
+[NPC Generator](https://github.com/Aliharu/Foundry-Ex3/wiki/NPC-Generator)
+
 [Other Features](https://github.com/Aliharu/Foundry-Ex3/wiki/Other-Features)
