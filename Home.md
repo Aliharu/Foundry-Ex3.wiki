@@ -10,6 +10,8 @@ Sequencer/J2BA - Can set animations that will trigger on attacks
 
 TokenMagicFX - Has support for automatic effects on anima changes
 
+TokenActionHud - You will need to install the TokenActionHud Core module and the TokenActionHud Exalted third module.
+
 # Sections
 
 [Sheet](https://github.com/Aliharu/Foundry-Ex3/wiki/Sheet)
