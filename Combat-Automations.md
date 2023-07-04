@@ -23,6 +23,16 @@ The Sun icon will set the current turn to that character, doing this will remove
 
 When the "Next Round" button is clicked on characters it will restore 5 motes to each character in the combat.
 
+## Poison
+
+When poison is added to a weapon it will apply to a character struck by a successful decisive attack using that weapon.
+
+Once applied when a new combat round begins the poison will take effect.  Dealing damage.
+
+The poison will also apply a dice penalty to all rolls
+
+The difficulty field does not do anything with automations and is just for viewing
+
 ## Sequencer/J2BA
 
 In the "effects" tab of attacks you can set different effects to use with sequencer.  On attacks a certain macro will trigger the effect between the token rolling the attack and the targeted token.  Preset effects will work but you can input your own effects.  Non-Preset effects may not work or look good depending on what was inputted.
