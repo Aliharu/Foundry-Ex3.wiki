@@ -14,6 +14,8 @@ After pasting the text into the importer make the following changes
 
 -Make sure certain text is on the same line.  All of the intimacies content should be on one line.  Weapons can take up to 2 lines before they break.  Charms and spells should work without edits to their content.
 
+- Non intimacy items like charms, spells, merits, and special abilities require a space between them to work.
+
 -If the import fails, check for inconsistencies.  Some stat blocks have inconsistent formatting such as using a comma instead of a semicolon to separate content.  This will make the formatter fail.
 
 ## Common Statblock pitfalls that the importer has a hard time with
