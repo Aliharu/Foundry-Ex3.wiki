@@ -8,15 +8,15 @@ For QCs things are a little more complicated.
 
 After pasting the text into the importer make the following changes
 
--Add the name on the first line
+- Add the name on the first line
 
--Weapons, Actions, and Intimacies do not have lines between them.  All other items such as charms and spells do.
+- Weapons, Actions, and Intimacies do not have lines between them.  All other items such as charms and spells do.
 
 -Make sure certain text is on the same line.  All of the intimacies content should be on one line.  Weapons can take up to 2 lines before they break.  Charms and spells should work without edits to their content.
 
 - Non intimacy items like charms, spells, merits, and special abilities require a space between them to work.
 
--If the import fails, check for inconsistencies.  Some stat blocks have inconsistent formatting such as using a comma instead of a semicolon to separate content.  This will make the formatter fail.
+- If the import fails, check for inconsistencies.  Some stat blocks have inconsistent formatting such as using a comma instead of a semicolon to separate content.  This will make the formatter fail.
 
 ## Common Statblock pitfalls that the importer has a hard time with
 * The attack importer checks for parentheses to see where the damage value is located so additional parentheses can mess with the importer.
