@@ -12,7 +12,9 @@ After pasting the text into the importer make the following changes
 
 - Weapons, Actions, and Intimacies do not have lines between them.  All other items such as charms and spells do.
 
-- Make sure certain text is on the same line.  All of the intimacies content should be on one line.  Weapons can take up to 2 lines before they break.  Charms and spells should work without edits to their content.
+- Make sure certain text is on the same line.  All of the intimacies content should be on one line.  Weapons can take up to 2 lines before they break.  
+
+- Charms and spells should work without edits to their content other than putting spaces between them.  Do not remove line breaks from charms and spells as this can break the importer.
 
 - Non intimacy items like charms, spells, merits, and special abilities require a space between them to work.
 
