@@ -12,6 +12,8 @@ TokenMagicFX - Has support for automatic effects on anima changes
 
 TokenActionHud - You will need to install the TokenActionHud Core module and the TokenActionHud Exalted third module.
 
+ArgonHud - You will need to install ArgonHud and ArgonHud Exalted Third
+
 # Sections
 
 [Sheet](https://github.com/Aliharu/Foundry-Ex3/wiki/Sheet)
