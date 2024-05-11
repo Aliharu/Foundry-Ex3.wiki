@@ -25,3 +25,5 @@ TokenActionHud - You will need to install the TokenActionHud Core module and the
 [NPC Generator](https://github.com/Aliharu/Foundry-Ex3/wiki/NPC-Generator)
 
 [Other Features](https://github.com/Aliharu/Foundry-Ex3/wiki/Other-Features)
+
+[Charm Triggers](https://github.com/Aliharu/Foundry-Ex3/wiki/Charm-Triggers)
