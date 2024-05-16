@@ -71,6 +71,7 @@ The formula for this is "formula mod formula" with valid mods being ">, <, <=, >
 Checks if you have a certain specific status such as "prone" or "hidden"
 
 Valid statuses
+
 aiming, prone, lightcover, heavycover, fullcover, grappled, grappling, disarmed, fulldefense, surprised, bleeding, poisoned, burning, dematerialized, blind, paralyzed, entangled, mounted, hidden, incapacitated
 
 ### Range
