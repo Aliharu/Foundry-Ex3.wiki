@@ -70,6 +70,8 @@ Valid inputs are all the magical materials.
 This is a catch all for most character stat checks.  For example "parry > 3" or would check if the character has a parry greater than 3.  "initiative > target-initiative" would check if your initiative is greater than the target initiative.
 The formula for this is "formula mod formula" with valid mods being ">, <, <=, >=, !=, =="
 
+These formulas only work on number values like "parry" and not on non number values like "caste".
+
 ### Has Status and Target Has Status
 Checks if you have a certain specific status such as "prone" or "hidden"
 
