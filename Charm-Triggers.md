@@ -46,9 +46,7 @@ This is a special bonus, it does not effect the roll in any way but will display
 
 ## Requirement Formatting.
 
-Requirements have a requirement and a value.  Similar to bonuses.
-
-## Requirement Formatting
+Requirements have a requirement and a value.  Similar to bonuses.  Special cases are listed below.
 
 ### Attack Type
 Accepts withering, decisive, and gambit as values
