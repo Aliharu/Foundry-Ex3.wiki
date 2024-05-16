@@ -14,7 +14,7 @@ For values that are "True or False" such as "Roll Twice" any value will set it t
 ## Special Cases
 Certain Effects have special value formatting which will be listed below.
 
-## Double Success and Damage Double Success
+### Double Success and Damage Double Success
 You can input a number "9" or if the Doubles bonus is capped you can format it like "9 cap 4" or "9 cap Essence"
 
 ### Reroll Die Face
@@ -44,4 +44,33 @@ Currently the only valid input is subtractTargetInitiative
 ### Display Message
 This is a special bonus, it does not effect the roll in any way but will display a message below the dice roll results.  Useful for if you want to declare a special effect when a condition is met that cannot be easily automated in game.
 
+## Requirement Formatting.
 
+Requirements have a requirement and a value.  Similar to bonuses.
+
+## Requirement Formatting
+
+### Attack Type
+Accepts withering, decisive, and gambit as values
+
+### Charm Added Amount
+Will check how many times the charm has been added to the roll.  For if the charm had different effects with different costs.
+
+### Martial Arts Level
+Valid inputs are standard, terrestrial, and mastery.
+
+### Sidereal Martial Art Enlightenment
+No value needed, checks if your character has this prerequisite.
+
+### Material Resonance/Standard/Dissonance
+Valid inputs are all the magical materials.
+
+### Formula
+This is a catch all for most character stat checks.  For example "parry > 3" or would check if the character has a parry greater than 3.  "initiative > target-initiative" would check if your initiative is greater than the target initiative.
+The formula for this is "formula mod formula" with valid mods being ">, <, <=, >=, !=, =="
+
+### Has Status and Target Has Status
+Checks if you have a certain specific status such as "prone" or "hidden"
+
+### Range
+Uses range inputs such as "close" and "extreme"
