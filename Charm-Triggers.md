@@ -27,7 +27,7 @@ If this bonus exists in the trigger it will trigger a full excellency.  If "Free
 Uses a format like how its displayed in the book charm costs so "1b" or "2a"
 
 ### Add or Spend Aura
-Type the name of the element "fire" "air" etc.
+Type the name of the element "fire" "air" etc. 'any' will trigger on any element
 
 ### Trigger on Tens / Trigger on Nines and Tens
 Valid values are
