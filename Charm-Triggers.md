@@ -1,1 +1,47 @@
-Placeholder
+# Charm Triggers
+
+Unlike typical dice bonuses charm triggers are triggered at a specific part of a roll and added at that point instead of when a charm is added to a roll.
+
+Charm triggers can have "Bonuses" and "Requirements" a bonus is something that roll does, and the requirement is something that needs to happen for the bonus to be added for example you could have bonus "+5 Damage" and requirement "Withering Attack"
+
+## Bonus Formatting
+Certain bonuses require certain formatting to work.  A lot of bonuses use typical dice roll formulas but there are some special instances listed below.
+
+Bonuses have "Effects" and "Values" the effect is the type of bonus being added and the value is what the value is.
+
+For values that are "True or False" such as "Roll Twice" any value will set it to true except putting false which will set the value to false.
+
+## Special Cases
+Certain Effects have special value formatting which will be listed below.
+
+## Double Success and Damage Double Success
+You can input a number "9" or if the Doubles bonus is capped you can format it like "9 cap 4" or "9 cap Essence"
+
+### Reroll Die Face
+For "Rerolls 6s until they cease to appear" you put the number that is being rerolled so for example "6".  If the charm only rerolls a certain amount of dice the format is "6 cap 3" or "6 cap essence" as an example using formulas.
+
+### Full Excellency
+If this bonus exists in the trigger it will trigger a full excellency.  If "Free" is typed into the value it will not cost motes otherwise it will.  It will add dice up to the current die cap.  Currently this only supports exalts that have a consistent excellency such as Solars and Dragonblooded and Lunars which will assume you add a 5 dot attribute as a second attribute.
+
+### Add or Spend Aura
+Type the name of the element "fire" "air" etc.
+
+### Trigger on Tens / Trigger on Nines and Tens
+Valid values are
+damage
+extraSuccess
+ignoreHardness
+postSoakDamage
+rerolllDie
+restoreMote
+
+### Set Damage Type
+Valid inputs are bashing, lethal, and aggravated
+
+### Trigger on Tens Damage
+Currently the only valid input is subtractTargetInitiative
+
+### Display Message
+This is a special bonus, it does not effect the roll in any way but will display a message below the dice roll results.  Useful for if you want to declare a special effect when a condition is met that cannot be easily automated in game.
+
+
