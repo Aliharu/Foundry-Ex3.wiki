@@ -23,6 +23,9 @@ For "Rerolls 6s until they cease to appear" you put the number that is being rer
 ### Full Excellency
 If this bonus exists in the trigger it will trigger a full excellency.  If "Free" is typed into the value it will not cost motes otherwise it will.  It will add dice up to the current die cap.  Currently this only supports exalts that have a consistent excellency such as Solars and Dragonblooded and Lunars which will assume you add a 5 dot attribute as a second attribute.
 
+### Health Cost
+Uses a format like how its displayed in the book charm costs so "1l" or "2a"
+
 ### Add or Spend Aura
 Type the name of the element "fire" "air" etc.
 
