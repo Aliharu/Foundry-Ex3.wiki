@@ -1,8 +1,8 @@
-# Charm Triggers
+# Dice Roll Triggers
 
-Unlike typical dice bonuses charm triggers are triggered at a specific part of a roll and added at that point instead of when a charm is added to a roll.
+Unlike typical dice bonuses dice roll triggers are triggered at a specific part of a roll and added at that point instead of when an item is added to a roll.
 
-Charm triggers can have "Bonuses" and "Requirements" a bonus is something that roll does, and the requirement is something that needs to happen for the bonus to be added for example you could have bonus "+5 Damage" and requirement "Withering Attack"
+Dice roll triggers can have "Bonuses" and "Requirements" a bonus is something that roll does, and the requirement is something that needs to happen for the bonus to be added for example you could have bonus "+5 Damage" and requirement "Withering Attack"
 
 ## Bonus Formatting
 Certain bonuses require certain formatting to work.  A lot of bonuses use typical dice roll formulas but there are some special instances listed below.
@@ -18,7 +18,7 @@ Certain Effects have special value formatting which will be listed below.
 You can input a number "9" or if the Doubles bonus is capped you can format it like "9 cap 4" or "9 cap Essence"
 
 ### Reroll Die Face
-For "Rerolls 6s until they cease to appear" you put the number that is being rerolled so for example "6".  If the charm only rerolls a certain amount of dice the format is "6 cap 3" or "6 cap essence" as an example using formulas.
+For "Rerolls 6s until they cease to appear" you put the number that is being rerolled so for example "6".  If the item only rerolls a certain amount of dice the format is "6 cap 3" or "6 cap essence" as an example using formulas.
 
 ### Full Excellency
 If this bonus exists in the trigger it will trigger a full excellency.  If "Free" is typed into the value it will not cost motes otherwise it will.  It will add dice up to the current die cap.  Currently this only supports exalts that have a consistent excellency such as Solars and Dragonblooded and Lunars which will assume you add a 5 dot attribute as a second attribute.
@@ -54,8 +54,8 @@ Requirements have a requirement and a value.  Similar to bonuses.  Special cases
 ### Attack Type
 Accepts withering, decisive, and gambit as values
 
-### Charm Added Amount
-Will check how many times the charm has been added to the roll.  For if the charm had different effects with different costs.
+### Item Added Amount
+Will check how many times the item has been added to the roll.  For if the item had different effects with different costs.
 
 ### Martial Arts Level
 Valid inputs are standard, terrestrial, and mastery.
