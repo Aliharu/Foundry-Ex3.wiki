@@ -28,4 +28,4 @@ ArgonHud - You will need to install ArgonHud and ArgonHud Exalted Third
 
 [Other Features](https://github.com/Aliharu/Foundry-Ex3/wiki/Other-Features)
 
-[Charm Triggers](https://github.com/Aliharu/Foundry-Ex3/wiki/Charm-Triggers)
+[Charm Triggers](https://github.com/Aliharu/Foundry-Ex3/wiki/Dice-Roll-Triggers)
