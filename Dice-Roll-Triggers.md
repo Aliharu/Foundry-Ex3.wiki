@@ -81,3 +81,8 @@ aiming, prone, lightcover, heavycover, fullcover, grappled, grappling, disarmed,
 
 ### Range
 Uses range inputs such as "close" and "extreme"
+
+### Classifications
+Used for character classifications
+
+Uses creatureofdarkness, demon, enemyoffate, fae, ghost, mortal, spirit, undead
