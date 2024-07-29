@@ -14,6 +14,16 @@ TokenActionHud - You will need to install the TokenActionHud Core module and the
 
 ArgonHud - You will need to install ArgonHud and ArgonHud Exalted Third
 
+# Content Modules - These require manual installation using these links
+
+Golden Calibration - A Fanmade Solar charmset
+
+https://raw.githubusercontent.com/Aliharu/Ex3-Golden-Calibration/master/module.json
+
+All Locations Map - A world map with book page references
+
+https://raw.githubusercontent.com/Aliharu/Ex3-All-Locations-Map/master/module.json
+
 # Sections
 
 [Sheet](https://github.com/Aliharu/Foundry-Ex3/wiki/Sheet)
