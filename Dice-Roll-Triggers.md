@@ -8,15 +8,15 @@ Dice roll triggers can have "Bonuses" and "Requirements" a bonus is something th
 
 The trigger time selector is for when the trigger is added.  This is important for things that trigger before dice are rolled or after dice are rolled.
 
-Before Roll: This will trigger right before the dice pool is assembled.  When the dice pool is assembled it checks for things like "flurry penalty" and other dice modifiers.  For attacks "dice rolled" means the accuracy roll.
+**Before Roll**: This will trigger right before the dice pool is assembled.  When the dice pool is assembled it checks for things like "flurry penalty" and other dice modifiers.  For attacks "dice rolled" means the accuracy roll.
 
-After Roll: This will trigger right after the dice are rolled but before anything is done with the results.
+**After Roll**: This will trigger right after the dice are rolled but before anything is done with the results.
 
-Before Damage Roll: Same as before roll but for the damage roll on an attack.
+**Before Damage Roll**: Same as before roll but for the damage roll on an attack.
 
-After Damage Roll: Same as after roll but for the damage roll on an attack.
+**After Damage Roll**: Same as after roll but for the damage roll on an attack.
 
-When item added: Will trigger when the item is added to the roll.
+**When item added**: Will trigger when the item is added to the roll.
 
 ## Bonus Formatting
 Certain bonuses require certain formatting to work.  A lot of bonuses use typical dice roll formulas but there are some special instances listed below.
