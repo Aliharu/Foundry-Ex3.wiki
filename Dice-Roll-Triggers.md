@@ -64,6 +64,7 @@ This requires some special formulas.
 **Precedence**: Optional field, if exists it will mean this triggers even on rerolled dice
 
 **Effects List**: 'damage', 'postsoakdamage', 'extrasuccess', 'ignorehardness', 'restoremote', 'soak', 'defense', 'subtractinitiative', 'subtractsuccesses', 'reducedamage'
+
 **Damage Effects List**: 'subtracttargetinitiative', 'subtractdamagesuccesses'
 
 Examples
