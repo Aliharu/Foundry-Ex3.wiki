@@ -52,6 +52,31 @@ postSoakDamage
 rerolllDie
 restoreMote
 
+### Specific Die Face Effect
+
+This requires some special formulas.
+
+<face>-<effect>-<cap(optional)>-<precedence(optional)>
+
+**Face**: Determines what die face the effect should trigger on
+**Effect**: What effect should happen on that die face
+**Cap**: Optional field, What the cap is, the max number allowed for this charm. (Leave blank or put 0 for no cap)
+**Precedence**: Optional field, if exists it will mean this triggers even on rerolled dice
+
+**Effects List**: 'damage', 'postsoakdamage', 'extrasuccess', 'ignorehardness', 'restoremote', 'soak', 'defense', 'subtractinitiative', 'subtractsuccesses', 'reducedamage'
+**Damage Effects List**: 'subtracttargetinitiative', 'subtractdamagesuccesses'
+
+Examples
+
+9-restoremote
+Restore motes on 9s.  Does not trigger on rerolled dice.
+
+10-damage-3-precendence
+On 10s add 1 damage die with a max of 3.  Will trigger even on rerolled dice
+
+1-soak-0-precedence
+On 1s add 1 soak with no cap (0 is no cap)
+
 ### Set Damage Type
 Valid inputs are bashing, lethal, and aggravated
 
