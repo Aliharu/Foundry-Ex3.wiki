@@ -56,11 +56,11 @@ restoreMote
 
 This requires some special formulas.
 
-<face>-<effect>-<cap(optional)>-<precedence(optional)>
+<face>:<effect>:<cap(optional)>:<precedence(optional)>
 
 **Face**: Determines what die face the effect should trigger on
 **Effect**: What effect should happen on that die face
-**Cap**: Optional field, What the cap is, the max number allowed for this charm. (Leave blank or put 0 for no cap)
+**Cap**: Optional field, What the cap is, the max number allowed for this charm. (Leave blank or put 0 for no cap), Cap can use other formula values like 'essence'
 **Precedence**: Optional field, if exists it will mean this triggers even on rerolled dice
 
 **Effects List**: 'damage', 'postsoakdamage', 'extrasuccess', 'ignorehardness', 'restoremote', 'soak', 'defense', 'subtractinitiative', 'subtractsuccesses', 'reducedamage'
