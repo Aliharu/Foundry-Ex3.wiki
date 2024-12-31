@@ -56,7 +56,7 @@ restoreMote
 
 This requires some special formulas.
 
-<face>:<effect>:<cap(optional)>:<precedence(optional)>
+face:effect:cap(optional):precedence(optional)
 
 **Face**: Determines what die face the effect should trigger on
 **Effect**: What effect should happen on that die face
