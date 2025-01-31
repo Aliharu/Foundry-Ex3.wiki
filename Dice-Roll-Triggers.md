@@ -72,10 +72,10 @@ Examples
 9-restoremote
 Restore motes on 9s.  Does not trigger on rerolled dice.
 
-10-damage-3-precendence
+10:damage-3:precendence
 On 10s add 1 damage die with a max of 3.  Will trigger even on rerolled dice
 
-1-soak-0-precedence
+1:soak:0:precedence
 On 1s add 1 soak with no cap (0 is no cap)
 
 ### Set Damage Type
