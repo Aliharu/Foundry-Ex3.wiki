@@ -65,6 +65,8 @@ face:effect:cap(optional):precedence(optional)
 
 **Effects List**: 'damage', 'postsoakdamage', 'extrasuccess', 'ignorehardness', 'restoremote', 'soak', 'defense', 'subtractinitiative', 'subtractsuccesses', 'reducedamage'
 
+You can add a "-" to make all values equal less than the number count or "+" to make all numbers equal or higher count such as "9+" for 9s and 10s.
+
 **Damage Effects List**: 'subtracttargetinitiative', 'subtractdamagesuccesses'
 
 Examples
@@ -77,6 +79,12 @@ On 10s add 1 damage die with a max of 3.  Will trigger even on rerolled dice
 
 1:soak:0:precedence
 On 1s add 1 soak with no cap (0 is no cap)
+
+2-:soak:
+2s and 1s add soak
+
+8+:damage:3
+8s, 9s, 10s add damage.  Capped at 3
 
 ### Set Damage Type
 Valid inputs are bashing, lethal, and aggravated
