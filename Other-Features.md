@@ -27,8 +27,14 @@ After pasting the text into the importer make the following changes
 * Make sure attacks and charm headers are only two lines long
 * Remove poisons from attacks
 * Ravana Quin's statblock in Ex3 Core Rules uses a different format than both Adversaries and QCs and will need major edits to work with the importer.
+* For intimacies both the formatting in the Dragonblooded/Lunars books and the Core book and HDNP should work.
 
-- For intimacies both the formatting in the Dragonblooded/Lunars books and the Core book and HDNP should work.
+## Statblock Issues
+
+### Ex3 Core
+
+#### Fogshark
+The Evasion/Parry line is below the Soak/Hardness line, it needs to be above it to work 
 
 # Item Search
 
