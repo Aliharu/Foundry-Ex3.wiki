@@ -28,7 +28,7 @@ After pasting the text into the importer make the following changes
 * Remove poisons from attacks
 * Ravana Quin's statblock in Ex3 Core Rules uses a different format than both Adversaries and QCs and will need major edits to work with the importer.
 
--For intimacies both the formatting in the Dragonblooded/Lunars books and the Core book and HDNP should work.
+- For intimacies both the formatting in the Dragonblooded/Lunars books and the Core book and HDNP should work.
 
 # Item Search
 
