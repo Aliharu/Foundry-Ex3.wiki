@@ -36,6 +36,15 @@ After pasting the text into the importer make the following changes
 #### Fogshark
 The Evasion/Parry line is below the Soak/Hardness line, it needs to be above it to work 
 
+#### War Ghost
+Replace the Soak/Hardness Special with Soak/Hardness: 0/0
+
+#### Greenmaw
+Attack (Tail slam) 10 dice (Damage 17) should be Attack (Tail slam): 10 dice (Damage 17)
+
+#### Tidemare
+Billowing Veil Defense (5m, 2i; Reflexive; Instant; Essence 1: needs to be Billowing Veil Defense (5m, 2i; Reflexive; Instant; Essence 1):
+
 # Item Search
 
 Item search button at the bottom of the compendium tab.  Will search compendium and world items.
