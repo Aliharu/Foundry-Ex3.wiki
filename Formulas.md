@@ -6,7 +6,7 @@ For example "parry" if put in a valid numerical value such as the effect of an A
 Use **-()** around a key to make it a negative.  For example -(parry) would use -3 if the characters parry value is 3
 
 ## Target and Attacker
--  Use **target-** in front of a key to make it so it uses a character that is being targeted by FoundryVTT's targeting functionality.  These keys will return 0 if there is no token targeted.  This key modifier does not work on Active Effects.
+-  Use **target-** in front of a key to make it so it uses a character that is being targeted by FoundryVTT's targeting functionality.  These keys will return 0 if there is no token targeted, if multiple characters are targeted it will use the first one targeted.  This key modifier does not work on Active Effects.
 -  Use **attacker-** in front of a key to make it use the "attackers" key.  For example if using a defense charm that subtracts the targets strength from the attack you would use -(attacker-strength).  This key modifier does not work on Active Effects.
 
 ## List of Formula Keys
