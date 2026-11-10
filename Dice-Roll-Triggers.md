@@ -12,11 +12,23 @@ The trigger time selector is for when the trigger is added.  This is important f
 
 **After Roll**: This will trigger right after the dice are rolled but before anything is done with the results.
 
+**Before Defense Applies**: This will trigger after the attacks second prompt but before defense is applied to the roll.
+
 **Before Damage Roll**: Same as before roll but for the damage roll on an attack.
 
 **After Damage Roll**: Same as after roll but for the damage roll on an attack.
 
+**Before Damage Applies**: Before any damage automations are applied to the target
+
+**After Damage Applies**: After any damage automations are applied to the target
+
 **When item added**: Will trigger when the item is added to the roll.
+
+## Actor
+The Actor field is for very specific circumstances.  If the field is changed to "Target/Attacker" it will use that target for formula automations instead of the charm owner.
+
+## Requirement Mode
+By Default all requirements need to be met for the trigger to add bonuses.  Setting requirement mode to "OR" makes it so only 1 requirement needs to be met.
 
 ## Bonus Formatting
 Certain bonuses require certain formatting to work.  A lot of bonuses use typical dice roll formulas but there are some special instances listed below.
